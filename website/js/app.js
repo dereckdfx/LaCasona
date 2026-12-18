@@ -22,7 +22,7 @@ var dishes = $$(".dish"), words = $$(".word"), copies = $$(".slide-copy"),
     ings = $$(".ing-list"), dots = $$(".dots button"), floaters = $$(".fl");
 var N = dishes.length, active = 0;
 var cur = $("#cur"), live = $("#live"), hint = $(".drag-hint");
-var names = ["Al pastor", "El trompo", "Tacos", "Gringas"];
+var names = ["Al pastor", "Tacos", "Parrilla", "Alambres"];
 
 function posOf(i) {
   var d = ((i - active) % N + N) % N;
